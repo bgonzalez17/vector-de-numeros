@@ -1,0 +1,31 @@
+import java.util.Arrays;
+
+public class Main {
+
+    public static int[] BubbleSort(int[] numbers) {
+
+        for (int b = 0; b < numbers.length; b++) {
+
+            for (int c = 0; c < numbers.length - 1; c++) {
+
+                if (numbers[c] > numbers[c + 1]) {
+
+                    int temp = numbers[c];
+                    numbers[c] = numbers[c + 1];
+                    numbers[c + 1] = temp;
+                }
+            }
+        }
+
+        return numbers;
+    }
+
+    public static void main(String[] args) {
+
+        int[] numbers = {5, 1, 8, 7, 6, 2};
+
+        BubbleSort(numbers);
+
+        System.out.println(Arrays.toString(numbers));
+    }
+}
